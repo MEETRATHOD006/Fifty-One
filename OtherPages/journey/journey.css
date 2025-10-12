@@ -750,6 +750,8 @@ footer {
 
   .journey-text {
     width: 100%;
+    box-sizing: border-box;
+    padding: 0rem 1rem;
   }
 
   .journey-text h3 {
@@ -972,3 +974,4 @@ footer {
   }
 
 }
+
