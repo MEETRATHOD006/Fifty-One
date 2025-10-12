@@ -1,6 +1,6 @@
 @font-face {
   font-family: "P22";
-  src: url("/fonts/P22_Freely_Regular.ttf") format("truetype");
+  src: url("https://MEETRATHOD006.github.io/Fifty-One/fonts/P22_Freely_Regular.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
@@ -970,4 +970,5 @@ footer {
   .copyright {
     font-size: 0.8rem;
   }
+
 }
